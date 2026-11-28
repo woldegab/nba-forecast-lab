@@ -108,5 +108,55 @@
     "preview": "The model gives the Portland Trail Blazers a heavy favorite 75% chance to win at home against the Golden State Warriors. Portland has won 2 in a row with a 12-6 record. Golden State enters at 10-8 and has also won 2 in a row.",
     "prompt": "v4",
     "source": "ai"
+  },
+  "espn-401910046": {
+    "facts_sha256": "df400e35b49c5e50",
+    "game_id": "espn-401910046",
+    "generated_at_utc": "2026-11-28T18:59:36+00:00",
+    "headline": "Magic Visit Wizards for Friday Afternoon Game",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Magic a 59% chance against the Wizards. Orlando has lost 2 in a row, while Washington enters with a 7-12 record.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910047": {
+    "facts_sha256": "e0e6e02aaa0f8fe4",
+    "game_id": "espn-401910047",
+    "generated_at_utc": "2026-11-28T18:59:36+00:00",
+    "headline": "Hornets Host Nets in Charlotte",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Hornets a heavy favorite 82% chance at home. Charlotte has lost 6 in a row and sits at 4-13 overall. Brooklyn comes in with a 4-14 record after a loss.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910048": {
+    "facts_sha256": "252636ba08e02cc6",
+    "game_id": "espn-401910048",
+    "generated_at_utc": "2026-11-28T18:59:36+00:00",
+    "headline": "Bulls Host Pacers",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Bulls a heavy favorite 74% win chance at home against the Pacers. Chicago has won 2 in a row and brings a 6-12 record into the game, while Indiana sits at 6-13.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910049": {
+    "facts_sha256": "e2565e2617d9a6a0",
+    "game_id": "espn-401910049",
+    "generated_at_utc": "2026-11-28T18:59:36+00:00",
+    "headline": "Thunder visit Bucks in Friday matchup",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Thunder an 82% chance against the Bucks. Oklahoma City is a heavy favorite despite having lost 3 in a row, while Milwaukee has dropped 2 in a row and holds a 2-18 record.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910050": {
+    "facts_sha256": "6aba5ca40b9f6928",
+    "game_id": "espn-401910050",
+    "generated_at_utc": "2026-11-28T18:59:36+00:00",
+    "headline": "Rockets host 76ers in Houston",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model makes the Rockets a heavy favorite with a 74% win chance. Houston brings a 14-5 record and has won 2 straight, while the 76ers enter at 16-4 after playing yesterday.",
+    "prompt": "v4",
+    "source": "ai"
   }
 }

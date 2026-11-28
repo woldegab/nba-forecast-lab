@@ -1,1 +1,85 @@
-{}
+{
+  "espn-401909326": {
+    "facts_sha256": "c884b3e66357f092",
+    "game_id": "espn-401909326",
+    "generated_at_utc": "2026-11-28T19:00:04+00:00",
+    "recap": "The Heat beat the Knicks 108-105. The model had given the Heat a 31% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401909327": {
+    "facts_sha256": "6360c9d5b37f7e6c",
+    "game_id": "espn-401909327",
+    "generated_at_utc": "2026-11-28T19:00:04+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Detroit Pistons defeated the Milwaukee Bucks 113-98. The model's pre-game pick of the Pistons with a ninety-one percent win chance was correct.",
+    "source": "ai"
+  },
+  "espn-401909328": {
+    "facts_sha256": "ca754a652d19270e",
+    "game_id": "espn-401909328",
+    "generated_at_utc": "2026-11-28T19:00:04+00:00",
+    "recap": "The 76ers beat the Pacers 111-87. The model had given the 76ers a 67% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401909329": {
+    "facts_sha256": "63d9cfd9fe91db12",
+    "game_id": "espn-401909329",
+    "generated_at_utc": "2026-11-28T19:00:04+00:00",
+    "recap": "The Raptors beat the Nets 124-100. The model had given the Raptors a 79% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401909330": {
+    "facts_sha256": "021fb54ce116e4be",
+    "game_id": "espn-401909330",
+    "generated_at_utc": "2026-11-28T19:00:04+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Atlanta Hawks pulled off an upset by defeating the Boston Celtics 87-86. The pre-game model pick of the home team winning with a seventy percent chance was incorrect.",
+    "source": "ai"
+  },
+  "espn-401909331": {
+    "facts_sha256": "3f50be1c91a82060",
+    "game_id": "espn-401909331",
+    "generated_at_utc": "2026-11-28T19:00:04+00:00",
+    "recap": "The Grizzlies beat the Timberwolves 114-109. The model had given the Grizzlies a 27% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401909332": {
+    "facts_sha256": "b1ce1de50690481f",
+    "game_id": "espn-401909332",
+    "generated_at_utc": "2026-11-28T19:00:04+00:00",
+    "recap": "The Mavericks beat the Suns 113-109. The model had given the Mavericks a 33% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401909333": {
+    "facts_sha256": "6046977074bdc17f",
+    "game_id": "espn-401909333",
+    "generated_at_utc": "2026-11-28T19:00:04+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The San Antonio Spurs defeated the Los Angeles Lakers 99-96. The model's pre-game pick of the Spurs with a seventy percent win chance was correct.",
+    "source": "ai"
+  },
+  "espn-401909334": {
+    "facts_sha256": "a9ecd9c91b468ae9",
+    "game_id": "espn-401909334",
+    "generated_at_utc": "2026-11-28T19:00:04+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Denver Nuggets defeated the Utah Jazz 120-107. The model's pre-game pick of the Nuggets was right with a seventy-three percent win chance.",
+    "source": "ai"
+  },
+  "espn-401909335": {
+    "facts_sha256": "c86f92464583242e",
+    "game_id": "espn-401909335",
+    "generated_at_utc": "2026-11-28T19:00:04+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The New Orleans Pelicans defeated the LA Clippers 105-104 in an upset. The model was incorrect with its sixty-seven percent pre-game pick for the home team.",
+    "source": "ai"
+  },
+  "espn-401909336": {
+    "facts_sha256": "e485531a599efdd3",
+    "game_id": "espn-401909336",
+    "generated_at_utc": "2026-11-28T19:00:04+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Portland Trail Blazers defeated the Golden State Warriors 116-94. The model's pre-game pick of the Trail Blazers with a seventy-five percent win chance was correct.",
+    "source": "ai"
+  }
+}
