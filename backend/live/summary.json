@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
-  "updated_at": "2026-11-28T21:25:22+00:00",
+  "updated_at": "2026-11-29T19:24:31+00:00",
   "live": {
-    "games": 11,
-    "accuracy": 0.5454545454545454,
-    "brier": 0.2548365986888182,
-    "log_loss": 0.6944289350583289,
-    "home_win_rate": 0.36363636363636365
+    "games": 16,
+    "accuracy": 0.5625,
+    "brier": 0.27881832882581253,
+    "log_loss": 0.7643011451052711,
+    "home_win_rate": 0.4375
   },
   "backfill": {
     "games": 270,
@@ -16,13 +16,13 @@
     "home_win_rate": 0.5222222222222223
   },
   "all": {
-    "games": 281,
-    "accuracy": 0.6548042704626335,
-    "brier": 0.21621218104355872,
-    "log_loss": 0.6198818762673926,
-    "home_win_rate": 0.5160142348754448
+    "games": 286,
+    "accuracy": 0.6538461538461539,
+    "brier": 0.21822906835271327,
+    "log_loss": 0.6250940813537762,
+    "home_win_rate": 0.5174825174825175
   },
-  "pending": 5,
+  "pending": 10,
   "first_live_date": "2026-11-27",
   "note": "Live forecasts were saved before tip-off. Backfill rows were computed after the game from earlier results only, and are reported separately."
 }

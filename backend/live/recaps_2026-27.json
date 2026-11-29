@@ -81,5 +81,41 @@
     "model": "gemini-flash-lite-latest",
     "recap": "The Portland Trail Blazers defeated the Golden State Warriors 116-94. The model's pre-game pick of the Trail Blazers with a seventy-five percent win chance was correct.",
     "source": "ai"
+  },
+  "espn-401910046": {
+    "facts_sha256": "64f9a578d40f1357",
+    "game_id": "espn-401910046",
+    "generated_at_utc": "2026-11-29T19:25:33+00:00",
+    "recap": "The Magic beat the Wizards 116-91. The model had given the Magic a 59% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910047": {
+    "facts_sha256": "d0dfb309841d6844",
+    "game_id": "espn-401910047",
+    "generated_at_utc": "2026-11-29T19:25:33+00:00",
+    "recap": "The Nets beat the Hornets 118-116. The model had given the Nets a 18% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910048": {
+    "facts_sha256": "4866d6829b984833",
+    "game_id": "espn-401910048",
+    "generated_at_utc": "2026-11-29T19:25:33+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Chicago Bulls defeated the Indiana Pacers 108-107. The model's pre-game pick of the Bulls was correct with a seventy-four percent win chance.",
+    "source": "ai"
+  },
+  "espn-401910049": {
+    "facts_sha256": "32c25e2cb90ca18d",
+    "game_id": "espn-401910049",
+    "generated_at_utc": "2026-11-29T19:25:33+00:00",
+    "recap": "The Bucks beat the Thunder 119-111. The model had given the Bucks a 18% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910050": {
+    "facts_sha256": "e95c60b9f6f26e82",
+    "game_id": "espn-401910050",
+    "generated_at_utc": "2026-11-29T19:25:33+00:00",
+    "recap": "The Rockets beat the 76ers 131-93. The model had given the Rockets a 74% chance, so the pick held.",
+    "source": "template"
   }
 }
