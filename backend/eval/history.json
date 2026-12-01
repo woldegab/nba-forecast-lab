@@ -1,0 +1,25 @@
+[
+  {
+    "date": "2026-12-01",
+    "model": "gemini-flash-lite-latest",
+    "prompt": "v4",
+    "previews": {
+      "n": 20,
+      "answered": 20,
+      "passed": 20,
+      "request_failures": 0,
+      "failures": {},
+      "judge_good": 14,
+      "judged": 20
+    },
+    "recaps": {
+      "n": 20,
+      "answered": 20,
+      "passed": 3,
+      "request_failures": 0,
+      "failures": {
+        "says the loser won": 17
+      }
+    }
+  }
+]
