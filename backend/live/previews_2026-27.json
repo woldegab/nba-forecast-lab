@@ -258,5 +258,55 @@
     "preview": "The model gives the Timberwolves a heavy favorite 79% chance to win against the Kings. Minnesota has lost 1 in a row, while Sacramento has lost 2 in a row and holds a 2-16 record.",
     "prompt": "v4",
     "source": "ai"
+  },
+  "espn-401910063": {
+    "facts_sha256": "b1fd964318f58f89",
+    "game_id": "espn-401910063",
+    "generated_at_utc": "2026-12-01T00:09:09+00:00",
+    "headline": "Thunder and Nets Face Off in Brooklyn",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model makes the Thunder a heavy favorite with a 74% win chance over the Nets. Oklahoma City has lost 4 in a row. Brooklyn enters the game with a 5-14 record.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910064": {
+    "facts_sha256": "55aa20085ef1c53c",
+    "game_id": "espn-401910064",
+    "generated_at_utc": "2026-12-01T00:09:09+00:00",
+    "headline": "Rockets Host Lakers in Houston",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Rockets a 69% chance against the Lakers. Houston has won 3 straight and holds a 15-5 record, while Los Angeles comes in at 16-4.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910065": {
+    "facts_sha256": "43189c61cd10398e",
+    "game_id": "espn-401910065",
+    "generated_at_utc": "2026-12-01T00:09:09+00:00",
+    "headline": "Mavericks host Celtics in Dallas",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Celtics a 55% chance against the Mavericks. Boston has lost 2 in a row, while Dallas has won 5 straight and goes into the game with a 7-3 last-10 record.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910066": {
+    "facts_sha256": "eb687a3a50ec08ae",
+    "game_id": "espn-401910066",
+    "generated_at_utc": "2026-12-01T00:09:09+00:00",
+    "headline": "Bucks Host Spurs on November 30",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model makes the Spurs a heavy favorite with an 83% chance to beat the Bucks. San Antonio has won 2 straight and goes into Milwaukee with a 17-4 record. The Bucks carry a 3-18 record into the game after winning their last outing.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910067": {
+    "facts_sha256": "d8cda1a677f15601",
+    "game_id": "espn-401910067",
+    "generated_at_utc": "2026-12-01T00:09:09+00:00",
+    "headline": "Kings Host Pelicans for a Toss-Up",
+    "model": "gemini-flash-lite-latest",
+    "preview": "This game is a toss-up with a 50% chance for both teams. The Kings are 1-9 in their last 10 and have lost 3 in a row, while the Pelicans are 2-8 in their last 10.",
+    "prompt": "v4",
+    "source": "ai"
   }
 }
