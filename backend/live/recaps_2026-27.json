@@ -190,5 +190,35 @@
     "model": "gemini-flash-lite-latest",
     "recap": "The Minnesota Timberwolves defeated the Sacramento Kings 116-98. The model's pre-game pick for the Timberwolves was right with a seventy-nine percent win chance.",
     "source": "ai"
+  },
+  "espn-401910063": {
+    "facts_sha256": "7009bcbfc93b0bd0",
+    "game_id": "espn-401910063",
+    "generated_at_utc": "2026-12-02T09:09:18+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Oklahoma City Thunder defeated the Brooklyn Nets 109-101. The model's pre-game pick of the Thunder was right, with a seventy-four percent win chance.",
+    "source": "ai"
+  },
+  "espn-401910064": {
+    "facts_sha256": "2c77ac793f0a3638",
+    "game_id": "espn-401910064",
+    "generated_at_utc": "2026-12-02T09:09:18+00:00",
+    "recap": "The Rockets beat the Lakers 110-105. The model had given the Rockets a 69% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910065": {
+    "facts_sha256": "631fd57d88866f87",
+    "game_id": "espn-401910065",
+    "generated_at_utc": "2026-12-02T09:09:18+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Boston Celtics defeated the Dallas Mavericks 125-101. The model's pre-game pick of the Celtics was right with a 55% win chance.",
+    "source": "ai"
+  },
+  "espn-401910066": {
+    "facts_sha256": "105948e766e0e0e7",
+    "game_id": "espn-401910066",
+    "generated_at_utc": "2026-12-02T09:09:18+00:00",
+    "recap": "The Bucks beat the Spurs 132-125. The model had given the Bucks a 17% chance, so this one was an upset.",
+    "source": "template"
   }
 }
