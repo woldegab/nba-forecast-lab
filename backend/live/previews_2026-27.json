@@ -409,6 +409,26 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910086": {
+    "facts_sha256": "84cb6615887a9e6a",
+    "game_id": "espn-401910086",
+    "generated_at_utc": "2026-12-03T13:34:47+00:00",
+    "headline": "Heat Host Wizards",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model makes the Heat a heavy favorite with an 86% win chance at home against the Wizards. Miami brings a 13-7 record and has won 3 straight, while Washington sits at 7-13 and has lost 2 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910087": {
+    "facts_sha256": "008765c09ec73231",
+    "game_id": "espn-401910087",
+    "generated_at_utc": "2026-12-03T13:34:47+00:00",
+    "headline": "Bulls and Cavaliers Face Off",
+    "model": "gemini-flash-lite-latest",
+    "preview": "This game is a close toss-up with the model giving both the Bulls and the Cavaliers a 50% chance to win. The Bulls have won 4 straight games and went 7-3 in their last 10, while the Cavaliers have lost 4 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401910088": {
     "facts_sha256": "61fb377c9f3fda33",
     "game_id": "espn-401910088",
@@ -416,6 +436,16 @@
     "headline": "Spurs host Raptors in San Antonio",
     "model": "gemini-flash-lite-latest",
     "preview": "The model gives the Spurs an 86% chance as a heavy favorite at home against the Raptors. San Antonio holds a 17-5 record and went 7-3 in its last 10 games, while Toronto enters with an 8-12 record.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910089": {
+    "facts_sha256": "77e2d2e1dadb3d74",
+    "game_id": "espn-401910089",
+    "generated_at_utc": "2026-12-03T13:34:47+00:00",
+    "headline": "Trail Blazers host Jazz in late-night matchup",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model makes the Trail Blazers a heavy favorite with an 85% chance to beat the Jazz. Portland holds a 14-7 record, while Utah has won 2 in a row.",
     "prompt": "v4",
     "source": "ai"
   }
