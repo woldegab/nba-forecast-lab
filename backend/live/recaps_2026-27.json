@@ -294,11 +294,33 @@
     "recap": "The Pacers beat the Hawks 127-119. The model had given the Pacers a 16% chance, so this one was an upset.",
     "source": "template"
   },
+  "espn-401910086": {
+    "facts_sha256": "a8c4ea2c3d4bdc3e",
+    "game_id": "espn-401910086",
+    "generated_at_utc": "2026-12-04T19:46:52+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Miami Heat defeated the Washington Wizards 125-121. The model's pre-game pick of the Heat was correct with an eighty-six percent win chance.",
+    "source": "ai"
+  },
+  "espn-401910087": {
+    "facts_sha256": "1a1b958a29536238",
+    "game_id": "espn-401910087",
+    "generated_at_utc": "2026-12-04T19:46:52+00:00",
+    "recap": "The Cavaliers beat the Bulls 116-104. The model had given the Cavaliers a 50% chance, so the pick held.",
+    "source": "template"
+  },
   "espn-401910088": {
     "facts_sha256": "d479bae5f3449c9f",
     "game_id": "espn-401910088",
     "generated_at_utc": "2026-12-03T13:35:11+00:00",
     "recap": "The Spurs beat the Raptors 120-109. The model had given the Spurs a 86% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910089": {
+    "facts_sha256": "33e67d39127be258",
+    "game_id": "espn-401910089",
+    "generated_at_utc": "2026-12-04T19:46:52+00:00",
+    "recap": "The Trail Blazers beat the Jazz 118-109. The model had given the Trail Blazers a 85% chance, so the pick held.",
     "source": "template"
   }
 }

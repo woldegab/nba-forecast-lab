@@ -109,6 +109,26 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401909450": {
+    "facts_sha256": "7979ff51ae753aef",
+    "game_id": "espn-401909450",
+    "generated_at_utc": "2026-12-04T19:46:39+00:00",
+    "headline": "Hawks host 76ers in Atlanta",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Hawks a slight edge with a 60% win chance over the 76ers. Atlanta holds a 13-8 record and has lost 2 in a row. Philadelphia enters at 18-5 and has won 2 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401909451": {
+    "facts_sha256": "ea28b68289bcd7e0",
+    "game_id": "espn-401909451",
+    "generated_at_utc": "2026-12-04T19:46:39+00:00",
+    "headline": "Spurs Visit Mavericks",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Spurs a heavy favorite 72% chance against the Mavericks. San Antonio holds an 18-5 record and has won 1 straight, while Dallas has lost 2 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401910046": {
     "facts_sha256": "df400e35b49c5e50",
     "game_id": "espn-401910046",
