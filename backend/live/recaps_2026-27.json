@@ -82,6 +82,21 @@
     "recap": "The Portland Trail Blazers defeated the Golden State Warriors 116-94. The model's pre-game pick of the Trail Blazers with a seventy-five percent win chance was correct.",
     "source": "ai"
   },
+  "espn-401909450": {
+    "facts_sha256": "06bd0db068b32cdc",
+    "game_id": "espn-401909450",
+    "generated_at_utc": "2026-12-05T19:23:04+00:00",
+    "recap": "The Hawks beat the 76ers 107-98. The model had given the Hawks a 60% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401909451": {
+    "facts_sha256": "b5918283601be462",
+    "game_id": "espn-401909451",
+    "generated_at_utc": "2026-12-05T19:23:04+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The San Antonio Spurs defeated the Dallas Mavericks 129-122. The model's pre-game pick of seventy-two percent was right.",
+    "source": "ai"
+  },
   "espn-401910046": {
     "facts_sha256": "64f9a578d40f1357",
     "game_id": "espn-401910046",

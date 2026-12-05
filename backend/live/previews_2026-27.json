@@ -129,6 +129,26 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401909452": {
+    "facts_sha256": "13e9bf2aa56e0eac",
+    "game_id": "espn-401909452",
+    "generated_at_utc": "2026-12-05T19:22:56+00:00",
+    "headline": "Pistons Host Celtics in Detroit",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Pistons a 55% chance against the Celtics. Detroit has won 1 straight and is 6-4 in its last 10, while Boston has won 2 in a row and stands at 14-8.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401909453": {
+    "facts_sha256": "cc7c7bccefc163aa",
+    "game_id": "espn-401909453",
+    "generated_at_utc": "2026-12-05T19:22:56+00:00",
+    "headline": "Trail Blazers host Grizzlies",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Trail Blazers a heavy favorite 72% chance at home. Portland enters with a 15-7 record and has won 1 straight, while the Grizzlies have lost 3 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401910046": {
     "facts_sha256": "df400e35b49c5e50",
     "game_id": "espn-401910046",
