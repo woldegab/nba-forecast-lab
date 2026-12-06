@@ -97,6 +97,20 @@
     "recap": "The San Antonio Spurs defeated the Dallas Mavericks 129-122. The model's pre-game pick of seventy-two percent was right.",
     "source": "ai"
   },
+  "espn-401909452": {
+    "facts_sha256": "2753253cc802f6d0",
+    "game_id": "espn-401909452",
+    "generated_at_utc": "2026-12-06T19:23:29+00:00",
+    "recap": "The Celtics beat the Pistons 117-103. The model had given the Celtics a 45% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401909453": {
+    "facts_sha256": "f7aeb61fd1f331a9",
+    "game_id": "espn-401909453",
+    "generated_at_utc": "2026-12-06T19:23:29+00:00",
+    "recap": "The Grizzlies beat the Trail Blazers 102-88. The model had given the Grizzlies a 28% chance, so this one was an upset.",
+    "source": "template"
+  },
   "espn-401910046": {
     "facts_sha256": "64f9a578d40f1357",
     "game_id": "espn-401910046",
