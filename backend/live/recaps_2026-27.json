@@ -403,5 +403,20 @@
     "model": "gemini-flash-lite-latest",
     "recap": "The Denver Nuggets defeated the Sacramento Kings 115-102. The model's pre-game pick was right at 87%.",
     "source": "ai"
+  },
+  "espn-401937105": {
+    "facts_sha256": "3b68ba1fea142345",
+    "game_id": "espn-401937105",
+    "generated_at_utc": "2026-12-08T22:27:59+00:00",
+    "recap": "The Nets beat the Bulls 118-91. The model had given the Nets a 30% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401937106": {
+    "facts_sha256": "2baa40eb1e8084e5",
+    "game_id": "espn-401937106",
+    "generated_at_utc": "2026-12-08T22:27:59+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Golden State Warriors defeated the New Orleans Pelicans 120-119. The model correctly picked the Warriors to win with a fifty-four percent chance.",
+    "source": "ai"
   }
 }

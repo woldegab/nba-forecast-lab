@@ -489,6 +489,26 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401937079": {
+    "facts_sha256": "f79d8f572c445fdd",
+    "game_id": "espn-401937079",
+    "generated_at_utc": "2026-12-08T22:27:50+00:00",
+    "headline": "Celtics visit Hawks in a close game",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Celtics a 53% chance against the Hawks. Boston has won 3 straight, while Atlanta has gone 7-3 in its last 10.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401937080": {
+    "facts_sha256": "c21cbe85556fc59f",
+    "game_id": "espn-401937080",
+    "generated_at_utc": "2026-12-08T22:27:50+00:00",
+    "headline": "Spurs face Grizzlies in Memphis",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Spurs a 66% chance to win. San Antonio has won 2 in a row and holds a 19-5 record. Memphis enters with a 16-8 record and has won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937096": {
     "facts_sha256": "29d0c0172a2172f9",
     "game_id": "espn-401937096",
