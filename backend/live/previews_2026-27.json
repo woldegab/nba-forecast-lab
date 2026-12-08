@@ -558,5 +558,25 @@
     "preview": "The model gives the Nuggets an 87% chance to win at home against the Kings. Denver holds an 11-8 record and has lost 2 in a row, while Sacramento sits at 2-18 and has lost 4 in a row.",
     "prompt": "v4",
     "source": "ai"
+  },
+  "espn-401937105": {
+    "facts_sha256": "fb3deea843a687aa",
+    "game_id": "espn-401937105",
+    "generated_at_utc": "2026-12-08T00:35:32+00:00",
+    "headline": "Bulls face Nets at home",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Bulls a heavy favorite 70% chance against the Nets. Chicago holds an 8-13 record and has lost 1 in a row, while Brooklyn sits at 6-15 and has won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401937106": {
+    "facts_sha256": "cf672eadaa27bd72",
+    "game_id": "espn-401937106",
+    "generated_at_utc": "2026-12-08T00:35:32+00:00",
+    "headline": "Warriors and Pelicans Clash",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Warriors a 54% chance against the Pelicans. Golden State has lost 1 in a row, while New Orleans has lost 2 in a row and is 2-8 in its last 10.",
+    "prompt": "v4",
+    "source": "ai"
   }
 }

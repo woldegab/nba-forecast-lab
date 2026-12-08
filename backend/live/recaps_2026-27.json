@@ -351,5 +351,57 @@
     "generated_at_utc": "2026-12-04T19:46:52+00:00",
     "recap": "The Trail Blazers beat the Jazz 118-109. The model had given the Trail Blazers a 85% chance, so the pick held.",
     "source": "template"
+  },
+  "espn-401937096": {
+    "facts_sha256": "c4efa3c426883742",
+    "game_id": "espn-401937096",
+    "generated_at_utc": "2026-12-08T00:35:40+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Houston Rockets defeated the Phoenix Suns 121-110. The model's pre-game pick of the Rockets with a seventy-seven percent win chance was correct.",
+    "source": "ai"
+  },
+  "espn-401937097": {
+    "facts_sha256": "4775b38532fbd78e",
+    "game_id": "espn-401937097",
+    "generated_at_utc": "2026-12-08T00:35:40+00:00",
+    "recap": "The Jazz beat the Bucks 136-109. The model had given the Jazz a 59% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401937098": {
+    "facts_sha256": "2989853590af4309",
+    "game_id": "espn-401937098",
+    "generated_at_utc": "2026-12-08T00:35:40+00:00",
+    "recap": "The Magic beat the Cavaliers 118-105. The model had given the Magic a 41% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401937099": {
+    "facts_sha256": "694cbb201dc1abdf",
+    "game_id": "espn-401937099",
+    "generated_at_utc": "2026-12-08T00:35:40+00:00",
+    "recap": "The Wizards beat the Knicks 115-112. The model had given the Wizards a 15% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401937100": {
+    "facts_sha256": "683cf220a1fc0249",
+    "game_id": "espn-401937100",
+    "generated_at_utc": "2026-12-08T00:35:40+00:00",
+    "recap": "The Timberwolves beat the Clippers 105-104. The model had given the Timberwolves a 82% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401937101": {
+    "facts_sha256": "900081c2ef67e504",
+    "game_id": "espn-401937101",
+    "generated_at_utc": "2026-12-08T00:35:40+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Los Angeles Lakers defeated the Oklahoma City Thunder 117-113. The model's pre-game pick of the Lakers with a fifty-one percent win chance was correct.",
+    "source": "ai"
+  },
+  "espn-401937102": {
+    "facts_sha256": "d50535b8fa45897b",
+    "game_id": "espn-401937102",
+    "generated_at_utc": "2026-12-08T00:35:40+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Denver Nuggets defeated the Sacramento Kings 115-102. The model's pre-game pick was right at 87%.",
+    "source": "ai"
   }
 }
