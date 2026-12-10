@@ -352,6 +352,21 @@
     "recap": "The Trail Blazers beat the Jazz 118-109. The model had given the Trail Blazers a 85% chance, so the pick held.",
     "source": "template"
   },
+  "espn-401937079": {
+    "facts_sha256": "433035569bb4c492",
+    "game_id": "espn-401937079",
+    "generated_at_utc": "2026-12-10T01:34:30+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Boston Celtics defeated the Atlanta Hawks 111-97. The model's pre-game pick of the Celtics was right, with a win chance of 53 percent.",
+    "source": "ai"
+  },
+  "espn-401937080": {
+    "facts_sha256": "66df22ece35ba42e",
+    "game_id": "espn-401937080",
+    "generated_at_utc": "2026-12-10T01:34:30+00:00",
+    "recap": "The Spurs beat the Grizzlies 109-91. The model had given the Spurs a 66% chance, so the pick held.",
+    "source": "template"
+  },
   "espn-401937096": {
     "facts_sha256": "c4efa3c426883742",
     "game_id": "espn-401937096",
