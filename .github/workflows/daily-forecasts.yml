@@ -1,5 +1,7 @@
 # Each morning: record last night's final scores and save today's forecasts
-# before any game tips off, then commit the ledger. The commit timestamp is
+# before any game tips off, then commit the ledger. Then import last night's
+# player box scores from ESPN (a separate commit, so a problem there never
+# holds up the forecasts). The commit timestamp is
 # public proof that each forecast existed before its game.
 name: Daily forecasts
 
@@ -48,5 +50,20 @@ jobs:
             echo "No changes today."
           else
             git commit -m "Forecasts for $(TZ=America/New_York date +%Y-%m-%d)"
+            git push
+          fi
+      - name: Import player box scores from ESPN
+        id: players
+        continue-on-error: true
+        run: python backend/espn_players.py
+      - name: Commit player stats
+        if: steps.players.outcome == 'success'
+        run: |
+          git add backend/data/current.sqlite3
+          if git diff --cached --quiet; then
+            echo "No new player stats."
+          else
+            git commit -m "Player stats for $(TZ=America/New_York date +%Y-%m-%d)"
+            git pull --rebase
             git push
           fi

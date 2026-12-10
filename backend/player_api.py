@@ -14,10 +14,12 @@ def _has(db, schema, table):
     return db.execute(f"SELECT 1 FROM {schema}.sqlite_master WHERE name=?", (table,)).fetchone() is not None
 
 
-def player_router(database=DEFAULT_DB, current=CURRENT_DB):
+def player_router(database=DEFAULT_DB, current=CURRENT_DB, careers=None):
     """Player pages read the archive plus the small current-season file (this season's
-    games and career stats), which a daily job refreshes. If a season is in both,
-    the current file wins."""
+    games, refreshed daily) and the careers file (refreshed weekly from a home Mac).
+    If a season is in both game files, the current file wins. Careers are read from
+    careers.sqlite3 next to the current file, or from the current file if that's absent."""
+    careers = Path(careers) if careers else Path(current).with_name('careers.sqlite3')
     router = APIRouter()
 
     @contextmanager
@@ -34,6 +36,8 @@ def player_router(database=DEFAULT_DB, current=CURRENT_DB):
                                '(SELECT DISTINCT season FROM cur.player_games) UNION ALL '
                                if _has(db, 'main', 'player_games') else '')
                     db.execute(f'CREATE TEMP VIEW player_games AS {archive}SELECT * FROM cur.player_games')
+            if careers.exists():
+                db.execute('ATTACH DATABASE ? AS car', (f'{careers.resolve().as_uri()}?mode=ro',))
             if not db.execute("SELECT 1 FROM sqlite_temp_master WHERE name='player_games' "
                               "UNION SELECT 1 FROM main.sqlite_master WHERE name='player_games'").fetchone():
                 raise HTTPException(503, 'Import player logs with backend/import_players.py first.')
@@ -41,16 +45,23 @@ def player_router(database=DEFAULT_DB, current=CURRENT_DB):
         finally:
             db.close()
 
+    def career_schema(db):
+        for schema, path in (('car', careers), ('cur', Path(current))):
+            if path.exists() and _has(db, schema, 'player_careers'):
+                return schema
+        return None
+
     def career(db, player_id):
-        if not Path(current).exists() or not _has(db, 'cur', 'player_careers'):
+        schema = career_schema(db)
+        if not schema:
             return None
-        total = db.execute('SELECT * FROM cur.player_careers WHERE player_id=?', (player_id,)).fetchone()
+        total = db.execute(f'SELECT * FROM {schema}.player_careers WHERE player_id=?', (player_id,)).fetchone()
         if not total or not total['gp']:
             return None
         per_game = lambda row: {f: row[f] / row['gp'] if row['gp'] else None
                                 for f in ('points', 'rebounds', 'assists', 'minutes')}
         seasons = [dict(season=r['season'], teams=r['teams'], games=r['gp'], **per_game(r)) for r in db.execute(
-            'SELECT * FROM cur.player_seasons WHERE player_id=? ORDER BY season DESC', (player_id,))]
+            f'SELECT * FROM {schema}.player_seasons WHERE player_id=? ORDER BY season DESC', (player_id,))]
         return dict(games=total['gp'], first_season=total['first_season'], last_season=total['last_season'],
                     updated_at=total['updated_at'], averages=per_game(total), seasons=seasons)
 

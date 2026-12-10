@@ -1,7 +1,8 @@
 """Import career regular-season stats for every player in a season, from stats.nba.com.
 
-Writes season-by-season totals and career totals to the small current-season
-database (data/current.sqlite3), which the player pages read alongside the archive.
+Writes season-by-season totals and career totals to data/careers.sqlite3, which the
+player pages read alongside the archive. It is kept apart from data/current.sqlite3
+(this season's games, updated daily by GitHub Actions) so the two never collide in git.
 About one request per player, spaced out so NBA.com doesn't throttle the run:
 roughly 10-20 minutes for a full season's players. Run from a home connection;
 stats.nba.com blocks cloud servers such as GitHub Actions.
@@ -16,6 +17,7 @@ import time
 from import_games import DEFAULT_DB
 
 CURRENT_DB = Path(__file__).parent / 'data' / 'current.sqlite3'
+CAREERS_DB = CURRENT_DB.with_name('careers.sqlite3')
 STATS = ('GP', 'MIN', 'PTS', 'REB', 'AST')
 
 
@@ -79,7 +81,8 @@ def season_players(season, databases):
             continue
         with sqlite3.connect(f'{Path(database).resolve().as_uri()}?mode=ro', uri=True) as db:
             if db.execute("SELECT 1 FROM sqlite_master WHERE name='player_games'").fetchone():
-                ids.update(r[0] for r in db.execute('SELECT DISTINCT player_id FROM player_games WHERE season=?', (season,)))
+                # Negative IDs are ESPN players with no NBA.com ID yet; NBA.com has no career for them.
+                ids.update(r[0] for r in db.execute('SELECT DISTINCT player_id FROM player_games WHERE season=? AND player_id > 0', (season,)))
     return sorted(ids)
 
 
@@ -97,11 +100,13 @@ def fetch(player_id, attempts=3, timeout=30):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--season', required=True, help='Import careers for players who appeared in this season')
-    parser.add_argument('--database', type=Path, default=CURRENT_DB)
+    parser.add_argument('--database', type=Path, default=CAREERS_DB)
+    parser.add_argument('--players-from', type=Path, default=CURRENT_DB,
+                        help="This season's player games (the daily-updated file)")
     parser.add_argument('--delay', type=float, default=0.8, help='Seconds between requests')
     parser.add_argument('--limit', type=int, help='Only the first N players (for testing)')
     args = parser.parse_args(argv)
-    players = season_players(args.season, [DEFAULT_DB, args.database])[:args.limit]
+    players = season_players(args.season, [DEFAULT_DB, args.players_from])[:args.limit]
     if not players:
         print(f'No players found for {args.season}. Run import_players.py first.', file=sys.stderr)
         return 1

@@ -63,11 +63,13 @@ each push      Render            rebuild the Docker image -> serve the API and t
 - `backend/live_forecast.py` keeps an append-only ledger. A forecast row is never rewritten;
   later runs only add the final score. Games that finished before the ledger first saw them are
   stored as *backfill* and kept out of the live record.
-- ESPN works from GitHub's servers, but stats.nba.com blocks cloud servers, so player stats
-  refresh from a home connection. Games are matched across sources by date and teams, so
+- ESPN works from GitHub's servers, but stats.nba.com blocks cloud servers. So the daily player
+  box scores come from ESPN (matched to NBA.com player IDs by name and team), and only career
+  stats refresh from a home connection. Games are matched across sources by date and teams, so
   nothing is double-counted.
-- The archive (`nba.sqlite3`) never changes. This season's player data lives in a small second
-  database (`current.sqlite3`), which keeps daily commits to a few hundred KB.
+- The archive (`nba.sqlite3`) never changes. This season's player games live in a small second
+  database (`current.sqlite3`, updated daily by GitHub Actions) and career stats in a third
+  (`careers.sqlite3`, updated weekly from a Mac), so the two jobs never edit the same file.
 
 **The stack.** Python, FastAPI and SQLite on the backend; React and Vite on the frontend; one
 Docker image serves both. GitHub Actions runs the tests on every push and the forecasts every
@@ -164,10 +166,13 @@ backend/.venv/bin/python backend/live_forecast.py update   # daily: results and 
 
 `update --source nba` rebuilds the whole season from stats.nba.com instead (home connection only).
 
-**Player stats** run on a Mac at 8:30 a.m.:
+**Player game logs** come from ESPN in the same daily workflow (`backend/espn_players.py`).
+It fills in every finished game since the last imported date, so a missed day catches up.
+
+**Career stats** need a home connection, so they run on a Mac at 8:30 a.m. on Mondays:
 
 ```sh
-scripts/mac_refresh.sh            # this season's games; careers on Mondays or the first run
+scripts/mac_refresh.sh            # careers on Mondays or the first run; otherwise does nothing
 scripts/mac_refresh.sh --careers  # force a career refresh (10-20 minutes)
 ```
 

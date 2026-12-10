@@ -40,6 +40,10 @@ def store(records, database):
             player_name TEXT, team TEXT, matchup TEXT, result TEXT,
             minutes REAL, points INTEGER, rebounds INTEGER, assists INTEGER,
             PRIMARY KEY(game_id, player_id))''')
+        # The same appearance can arrive from NBA.com and from ESPN under different game IDs;
+        # keep only the newest copy of each player's game on a date.
+        db.executemany('DELETE FROM player_games WHERE player_id=? AND game_date=? AND game_id<>?',
+                       [(r[1], r[3], r[0]) for r in records])
         db.executemany('''INSERT INTO player_games VALUES (?,?,?,?,?,?,?,?,?,?,?,?)
             ON CONFLICT(game_id, player_id) DO UPDATE SET
             season=excluded.season, game_date=excluded.game_date, player_name=excluded.player_name,
