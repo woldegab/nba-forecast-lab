@@ -2,12 +2,13 @@
 from collections import defaultdict
 from contextlib import asynccontextmanager
 import csv
-from datetime import date as Date
+from datetime import date as Date, datetime, timezone
 import json
 import math
 from pathlib import Path
 
 import os
+from zoneinfo import ZoneInfo
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import FileResponse
@@ -63,6 +64,11 @@ def load_snapshot(folder):
     if set(dates_by_season) != set(report["coverage"]):
         raise ValueError("Unexpected season in predictions")
     return report, dict(games_by_date), seasons
+
+
+def eastern_today():
+    """Today's date in US Eastern, the timezone NBA game dates use."""
+    return datetime.now(timezone.utc).astimezone(ZoneInfo("America/New_York")).date().isoformat()
 
 
 def load_live(folder):
@@ -127,7 +133,10 @@ def create_app(data_dir=DATA_DIR, live_dir=LIVE_DIR, static_dir=STATIC_DIR, eval
     @app.get("/api/live")
     def live(recent: int = Query(40, ge=0, le=200)):
         summary, games = live_games()
-        upcoming = [g for g in games if g["home_score"] is None]
+        # Only today's and later games count as upcoming. A past game still missing its
+        # final score must not take over the Today page (it waits for the next update).
+        today = eastern_today()
+        upcoming = [g for g in games if g["home_score"] is None and g["date"] >= today]
         finished = [g for g in games if g["home_score"] is not None and g["mode"] == "live"]
         return dict(summary=summary, upcoming=upcoming, recent=finished[-recent:][::-1] if recent else [],
                     model_change=model_change())

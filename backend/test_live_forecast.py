@@ -310,3 +310,16 @@ class NextGamesTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class PendingDaysTests(unittest.TestCase):
+    def test_download_espn_refetches_days_still_missing_scores(self):
+        import live_forecast as lf
+        from datetime import datetime, timezone
+        from unittest import mock
+        fetched = []
+        start = dict(ratings={})
+        with mock.patch.object(lf, 'fetch_espn', side_effect=lambda day: fetched.append(day) or {}), \
+             mock.patch.object(lf, 'parse_espn', return_value=[]):
+            lf.download_espn(datetime(2026, 12, 10, 15, tzinfo=timezone.utc), start, {'2026-11-30', '2026-12-09'})
+        self.assertEqual(fetched, ['2026-11-30', '2026-12-09', '2026-12-10'])

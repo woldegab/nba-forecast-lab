@@ -277,11 +277,13 @@ def parse_espn(data, team_ids):
     return games
 
 
-def download_espn(now, start):
-    """Yesterday's and today's games from ESPN. Earlier results come from the ledger."""
+def download_espn(now, start, extra_days=()):
+    """Yesterday's and today's games from ESPN, plus any earlier dates still awaiting
+    a final score (extra_days), so a game that ran past a late run still gets recorded."""
     team_ids = {value["team"]: int(team) for team, value in start["ratings"].items()}
     today = now.astimezone(EASTERN).date()
-    days = [(today - timedelta(days=1)).isoformat(), today.isoformat()]
+    recent = [(today - timedelta(days=1)).isoformat(), today.isoformat()]
+    days = sorted(set(extra_days) - set(recent)) + recent
     games = {}
     for day in days:
         for game in parse_espn(fetch_espn(day), team_ids):
@@ -482,10 +484,12 @@ def main(argv=None):
             games = parse_schedule(json.loads(args.input.read_text()))
         elif args.source == "nba":
             games = download_games(now)
-        else:
-            games = download_espn(now, start)
         ledger_path = args.live_dir / LEDGER_FILE
         before = read_ledger(ledger_path)
+        if not args.input and args.source == "espn":
+            today = now.astimezone(EASTERN).date().isoformat()
+            pending_days = {r["game_date"] for r in before.values() if r["home_score"] == "" and r["game_date"] < today}
+            games = download_espn(now, start, pending_days)
         ledger, notes = update(games, start, before, now)
         write_ledger(ledger_path, ledger)
         summary = summarize(ledger, now)

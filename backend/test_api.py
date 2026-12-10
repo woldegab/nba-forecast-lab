@@ -1,3 +1,4 @@
+from unittest import mock
 import csv
 import json
 from pathlib import Path
@@ -75,6 +76,9 @@ class ApiTests(unittest.TestCase):
 
 class LiveAndStaticTests(unittest.TestCase):
     def setUp(self):
+        patcher = mock.patch('api.eastern_today', return_value='2026-11-26')
+        patcher.start()
+        self.addCleanup(patcher.stop)
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         self.path = Path(folder.name)
@@ -131,6 +135,11 @@ class LiveAndStaticTests(unittest.TestCase):
             self.assertEqual(change['since'], '2026-11-26T22:00:00+00:00')
             self.assertEqual(change['back_to_back'], 50.0)
             self.assertEqual(len(client.get('/api/teams').json()['teams']), 2)
+
+    def test_past_game_without_score_is_not_upcoming(self):
+        with mock.patch('api.eastern_today', return_value='2026-12-10'), self.client() as client:
+            body = client.get('/api/live').json()
+        self.assertEqual(body['upcoming'], [])
 
     def test_previews_attached_to_games(self):
         (self.live / 'previews_2026-27.json').write_text(json.dumps({'2': dict(
