@@ -149,6 +149,16 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401909456": {
+    "facts_sha256": "48e8d69e69292c99",
+    "game_id": "espn-401909456",
+    "generated_at_utc": "2026-12-11T06:50:15+00:00",
+    "headline": "Celtics and Spurs Meet on Neutral Court",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Spurs a 53% chance to win, giving them a close edge over the Celtics. San Antonio has won 3 straight, while Boston has won 4 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401910046": {
     "facts_sha256": "df400e35b49c5e50",
     "game_id": "espn-401910046",
