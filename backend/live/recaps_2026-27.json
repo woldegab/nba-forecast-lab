@@ -111,6 +111,13 @@
     "recap": "The Grizzlies beat the Trail Blazers 102-88. The model had given the Grizzlies a 28% chance, so this one was an upset.",
     "source": "template"
   },
+  "espn-401909456": {
+    "facts_sha256": "5f8190ec8c81401c",
+    "game_id": "espn-401909456",
+    "generated_at_utc": "2026-12-12T06:48:52+00:00",
+    "recap": "The Celtics beat the Spurs 94-84. The model had given the Celtics a 47% chance, so this one was an upset.",
+    "source": "template"
+  },
   "espn-401910046": {
     "facts_sha256": "64f9a578d40f1357",
     "game_id": "espn-401910046",

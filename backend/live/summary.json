@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updated_at": "2026-12-12T04:19:52+00:00",
+  "updated_at": "2026-12-12T06:48:03+00:00",
   "live": {
     "games": 74,
     "accuracy": 0.581081081081081,
@@ -22,7 +22,7 @@
     "log_loss": 0.6494329748022484,
     "home_win_rate": 0.5140449438202247
   },
-  "pending": 0,
+  "pending": 8,
   "first_live_date": "2026-11-27",
   "note": "Live forecasts were saved before tip-off. Backfill rows were computed after the game from earlier results only, and are reported separately."
 }
