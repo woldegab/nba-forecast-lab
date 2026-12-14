@@ -412,6 +412,13 @@
     "recap": "The Denver Nuggets defeated the Utah Jazz 137-123. The model's pre-game pick of Denver was right, with a win chance of 62%.",
     "source": "ai"
   },
+  "espn-401910097": {
+    "facts_sha256": "0727f35a1fc16a41",
+    "game_id": "espn-401910097",
+    "generated_at_utc": "2026-12-14T02:32:27+00:00",
+    "recap": "The Hawks beat the Trail Blazers 121-114. The model had given the Hawks a 45% chance, so this one was an upset.",
+    "source": "template"
+  },
   "espn-401937079": {
     "facts_sha256": "433035569bb4c492",
     "game_id": "espn-401937079",
