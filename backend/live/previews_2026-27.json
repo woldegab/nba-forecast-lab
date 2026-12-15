@@ -579,6 +579,26 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910115": {
+    "facts_sha256": "4f69e5dbbe9b677e",
+    "game_id": "espn-401910115",
+    "generated_at_utc": "2026-12-15T08:45:40+00:00",
+    "headline": "Spurs visit Cavaliers in Cleveland",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Spurs a heavy favorite 73% chance to win against the Cavaliers. San Antonio holds a strong 20-6 record and is 7-3 in its last 10 games, while Cleveland sits at 10-15 and has lost 3 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910116": {
+    "facts_sha256": "3c534d58e710f087",
+    "game_id": "espn-401910116",
+    "generated_at_utc": "2026-12-15T08:45:40+00:00",
+    "headline": "Trail Blazers host Nuggets in Portland",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Trail Blazers a 59% chance against the Nuggets. Portland has lost 3 in a row, while Denver has won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "f79d8f572c445fdd",
     "game_id": "espn-401937079",
