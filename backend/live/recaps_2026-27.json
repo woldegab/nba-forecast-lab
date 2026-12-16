@@ -419,6 +419,13 @@
     "recap": "The Hawks beat the Trail Blazers 121-114. The model had given the Hawks a 45% chance, so this one was an upset.",
     "source": "template"
   },
+  "espn-401910115": {
+    "facts_sha256": "2a2318c420ee62cd",
+    "game_id": "espn-401910115",
+    "generated_at_utc": "2026-12-16T05:05:06+00:00",
+    "recap": "The Spurs beat the Cavaliers 117-113. The model had given the Spurs a 73% chance, so the pick held.",
+    "source": "template"
+  },
   "espn-401937079": {
     "facts_sha256": "433035569bb4c492",
     "game_id": "espn-401937079",
