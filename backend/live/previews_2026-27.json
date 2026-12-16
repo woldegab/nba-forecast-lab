@@ -599,6 +599,136 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910117": {
+    "facts_sha256": "bdcb188d36d9dd82",
+    "game_id": "espn-401910117",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Celtics host Wizards in Boston",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Celtics a heavy favorite 93% chance over the Wizards. Boston has won 6 straight and is 18-8, while Washington has lost 2 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910118": {
+    "facts_sha256": "672300bce6bb8a13",
+    "game_id": "espn-401910118",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Hornets Host Clippers in Charlotte",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Hornets a 64% chance to win at home. Charlotte has won 2 straight, while the Clippers have lost 3 in a row and stand at 1-9 in their last 10.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910119": {
+    "facts_sha256": "c20b4606f4aa875e",
+    "game_id": "espn-401910119",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Pistons Host Suns",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Pistons a heavy favorite 76% chance at home. Detroit holds a 15-9 record and has lost 1 in a row, while the Suns sit at 11-14 and have won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910120": {
+    "facts_sha256": "ec7e76a3e0f6867b",
+    "game_id": "espn-401910120",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Pacers and Warriors Clash",
+    "model": "gemini-flash-lite-latest",
+    "preview": "This game is a toss-up with both the Pacers and Warriors given a 50% chance to win. The Pacers are 9-15 and have lost 1 in a row, while the Warriors stand at 14-11 and have also lost 1 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910121": {
+    "facts_sha256": "5f7eefefadfcc251",
+    "game_id": "espn-401910121",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Orlando Magic vs Cleveland Cavaliers Preview",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model makes the Magic a heavy favorite with a 77% win chance at home against the Cavaliers. Orlando has won 2 straight and holds a 13-11 record, while Cleveland has lost 4 in a row and is 2-8 in its last 10.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910122": {
+    "facts_sha256": "5a0f1209c4b3ee4e",
+    "game_id": "espn-401910122",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Mavericks and Nets Face Off",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Mavericks a 57% chance against the Nets. Dallas has won 2 straight, while Brooklyn has won 4 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910123": {
+    "facts_sha256": "329591014ee34ecb",
+    "game_id": "espn-401910123",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Spurs Visit Raptors in Toronto",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Spurs a 63% chance to win against the Raptors. San Antonio has won 1 straight and holds a 7-3 record in its last 10 games, while Toronto enters with a 10-14 record.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910124": {
+    "facts_sha256": "6ea6fe0c58ba2f43",
+    "game_id": "espn-401910124",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Bulls Host Jazz in Chicago",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Bulls a 63% chance against the Jazz. Chicago holds a 9-15 record and has lost 1 in a row, while Utah comes in at 7-20 having lost 2 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910125": {
+    "facts_sha256": "15c18aded1d2ccc4",
+    "game_id": "espn-401910125",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Grizzlies Host Heat in Close Game",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Grizzlies a 52% edge at home over the Heat in a close matchup. Memphis has won 2 in a row, while Miami has won 3 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910126": {
+    "facts_sha256": "32cece622df23fcf",
+    "game_id": "espn-401910126",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Pelicans host Knicks in New Orleans",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Knicks a heavy favorite 70% chance to win. New York has won 1 straight. The Pelicans have lost 4 in a row and go into the game with a 2-8 record in their last 10.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910127": {
+    "facts_sha256": "35a42836c84386ed",
+    "game_id": "espn-401910127",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Thunder host Kings on December 16",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Thunder a heavy favorite 87% chance at home against the Kings. Oklahoma City has won 1 straight, while Sacramento has won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910128": {
+    "facts_sha256": "d81d66b0dc595776",
+    "game_id": "espn-401910128",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Rockets host Bucks on December 16",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Rockets a heavy favorite 91% chance to win over the Bucks. Houston holds a 19-6 record and has lost 1 in a row, while Milwaukee has dropped 4 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910129": {
+    "facts_sha256": "c556e827cc3a0a15",
+    "game_id": "espn-401910129",
+    "generated_at_utc": "2026-12-16T20:20:56+00:00",
+    "headline": "Timberwolves Host Lakers",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Timberwolves a 59% chance against the Lakers. Minnesota has won 2 in a row and holds an 8-2 record in its last 10 games.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "f79d8f572c445fdd",
     "game_id": "espn-401937079",
