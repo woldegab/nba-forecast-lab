@@ -531,6 +531,28 @@
     "recap": "The Lakers beat the Timberwolves 121-118. The model had given the Lakers a 41% chance, so this one was an upset.",
     "source": "template"
   },
+  "espn-401910130": {
+    "facts_sha256": "29de3933f144ddad",
+    "game_id": "espn-401910130",
+    "generated_at_utc": "2026-12-18T16:53:00+00:00",
+    "recap": "The Trail Blazers beat the Pacers 108-100. The model had given the Trail Blazers a 60% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910131": {
+    "facts_sha256": "70dc4d9baa5e69c8",
+    "game_id": "espn-401910131",
+    "generated_at_utc": "2026-12-18T16:53:00+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Philadelphia 76ers defeated the Dallas Mavericks 111-108. The model correctly picked the 76ers, who had a sixty-seven percent chance to win.",
+    "source": "ai"
+  },
+  "espn-401910132": {
+    "facts_sha256": "7d5131a7952d5c52",
+    "game_id": "espn-401910132",
+    "generated_at_utc": "2026-12-18T16:53:00+00:00",
+    "recap": "The Hawks beat the Nuggets 122-115. The model had given the Hawks a 44% chance, so this one was an upset.",
+    "source": "template"
+  },
   "espn-401937079": {
     "facts_sha256": "433035569bb4c492",
     "game_id": "espn-401937079",
