@@ -553,6 +553,96 @@
     "recap": "The Hawks beat the Nuggets 122-115. The model had given the Hawks a 44% chance, so this one was an upset.",
     "source": "template"
   },
+  "espn-401910133": {
+    "facts_sha256": "80089fa23871af1b",
+    "game_id": "espn-401910133",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "recap": "The Hornets beat the Thunder 121-109. The model had given the Hornets a 45% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910134": {
+    "facts_sha256": "b1ba6f536f22645d",
+    "game_id": "espn-401910134",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Miami Heat defeated the LA Clippers 117-106. The model's pre-game pick of the Heat was correct with a seventy-nine percent win chance.",
+    "source": "ai"
+  },
+  "espn-401910135": {
+    "facts_sha256": "bdc30f109a5471c5",
+    "game_id": "espn-401910135",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "recap": "The Wizards beat the Knicks 108-105. The model had given the Wizards a 26% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910136": {
+    "facts_sha256": "b0c4b11d46132942",
+    "game_id": "espn-401910136",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "recap": "The Celtics beat the Jazz 144-129. The model had given the Celtics a 92% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910137": {
+    "facts_sha256": "1e1cf5676fe8b85e",
+    "game_id": "espn-401910137",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Orlando Magic defeated the Brooklyn Nets 101-97. The model's pre-game pick of the Magic with a sixty-two percent win chance was correct.",
+    "source": "ai"
+  },
+  "espn-401910138": {
+    "facts_sha256": "776eac453ebffdc9",
+    "game_id": "espn-401910138",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "recap": "The Pistons beat the Cavaliers 118-109. The model had given the Pistons a 75% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910139": {
+    "facts_sha256": "2b844776abb2f092",
+    "game_id": "espn-401910139",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Toronto Raptors defeated the Golden State Warriors 115-112. The model's pre-game pick of the Raptors was right with a sixty-one percent win chance.",
+    "source": "ai"
+  },
+  "espn-401910140": {
+    "facts_sha256": "0fd9dff4b6738bab",
+    "game_id": "espn-401910140",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Houston Rockets defeated the Memphis Grizzlies 131-104. The model correctly picked the Rockets, who had a fifty-eight percent win chance.",
+    "source": "ai"
+  },
+  "espn-401910141": {
+    "facts_sha256": "1c05bdc7774936fd",
+    "game_id": "espn-401910141",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Phoenix Suns defeated the Milwaukee Bucks 119-113. The pre-game model pick of the Suns was right with a sixty-eight percent win chance.",
+    "source": "ai"
+  },
+  "espn-401910142": {
+    "facts_sha256": "ef40366f25daeb71",
+    "game_id": "espn-401910142",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "recap": "The Lakers beat the Timberwolves 131-116. The model had given the Lakers a 43% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910143": {
+    "facts_sha256": "def68d6c63e5915e",
+    "game_id": "espn-401910143",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "recap": "The Kings beat the Pelicans 123-112. The model had given the Kings a 32% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910144": {
+    "facts_sha256": "2c106a404ce6ce73",
+    "game_id": "espn-401910144",
+    "generated_at_utc": "2026-12-19T15:57:30+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Chicago Bulls defeated the San Antonio Spurs 111-107 in a major upset. The model's pre-game pick of an 89% chance for the home team was incorrect.",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "433035569bb4c492",
     "game_id": "espn-401937079",

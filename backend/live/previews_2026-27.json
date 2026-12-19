@@ -875,6 +875,46 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910145": {
+    "facts_sha256": "926250cd60bdf28b",
+    "game_id": "espn-401910145",
+    "generated_at_utc": "2026-12-19T15:57:08+00:00",
+    "headline": "Trail Blazers visit Hornets",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Trail Blazers a 56% chance to win over the Hornets. Charlotte has won 4 straight, while Portland enters with a 16-11 record.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910146": {
+    "facts_sha256": "023903acac73223c",
+    "game_id": "espn-401910146",
+    "generated_at_utc": "2026-12-19T15:57:08+00:00",
+    "headline": "Hawks Host Magic in Atlanta",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Hawks a heavy favorite 72% chance to win at home. Atlanta holds a 16-10 record and has won 1 straight, while the Magic enter with a 14-12 record.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910147": {
+    "facts_sha256": "4c703cbeed9630ef",
+    "game_id": "espn-401910147",
+    "generated_at_utc": "2026-12-19T15:57:08+00:00",
+    "headline": "Mavericks host Bulls",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Mavericks a heavy favorite 75% chance to win at home against the Bulls. Dallas has lost 1 in a row with a 6-4 last-10 record, while Chicago has won 2 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910148": {
+    "facts_sha256": "7cc7e33aacb622ec",
+    "game_id": "espn-401910148",
+    "generated_at_utc": "2026-12-19T15:57:08+00:00",
+    "headline": "Nuggets and Lakers Face Off",
+    "model": "gemini-flash-lite-latest",
+    "preview": "This game is a close toss-up, with the model giving the Nuggets a 51% chance to win. Denver holds a 14-11 record and has lost 1 in a row. The Lakers enter with a 21-6 record and have won 3 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "f79d8f572c445fdd",
     "game_id": "espn-401937079",
