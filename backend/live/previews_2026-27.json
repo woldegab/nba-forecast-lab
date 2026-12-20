@@ -915,6 +915,104 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910149": {
+    "facts_sha256": "c48a61ca257bf6d5",
+    "game_id": "espn-401910149",
+    "generated_at_utc": "2026-12-20T16:13:38+00:00",
+    "headline": "Brooklyn Nets host Washington Wizards",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Nets a 64% chance at home. Brooklyn has lost 2 in a row, while the Wizards have won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910150": {
+    "facts_sha256": "e88cfa27dc9bb96a",
+    "game_id": "espn-401910150",
+    "generated_at_utc": "2026-12-20T16:13:38+00:00",
+    "headline": "Rockets at Raptors, 3:30 PM ET",
+    "preview": "The model gives the Rockets a 66% chance to win. The Rockets are 21-6 this season (9-1 in their last 10), and the Raptors are 11-15 (5-5).",
+    "source": "template"
+  },
+  "espn-401910151": {
+    "facts_sha256": "23ea07afce85b6cf",
+    "game_id": "espn-401910151",
+    "generated_at_utc": "2026-12-20T16:13:38+00:00",
+    "headline": "Memphis Faces Phoenix",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Grizzlies a 58% chance against the Suns. Memphis sits at 19-10 and has lost 1 in a row, while Phoenix enters with a 13-14 record.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910152": {
+    "facts_sha256": "fb3d3a0701af9e63",
+    "game_id": "espn-401910152",
+    "generated_at_utc": "2026-12-20T16:13:38+00:00",
+    "headline": "Cavaliers Host Jazz on December 20",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Cavaliers a heavy favorite 76% chance at home against the Jazz. Cleveland has lost 1 in a row at 11-17, while Utah has lost 4 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910153": {
+    "facts_sha256": "d55f115739e095b5",
+    "game_id": "espn-401910153",
+    "generated_at_utc": "2026-12-20T16:13:38+00:00",
+    "headline": "Heat Host Kings",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Heat an 87% chance at home against the Kings. Miami holds an 18-9 record and has won 1 straight, while Sacramento sits at 4-21 and has won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910154": {
+    "facts_sha256": "58b95fe1360c241a",
+    "game_id": "espn-401910154",
+    "generated_at_utc": "2026-12-20T16:13:38+00:00",
+    "headline": "Hawks host Thunder",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Hawks a 57% chance at home. Atlanta has won 2 straight, while the Thunder has lost 1 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910155": {
+    "facts_sha256": "0b2781d8a52595b7",
+    "game_id": "espn-401910155",
+    "generated_at_utc": "2026-12-20T16:13:38+00:00",
+    "headline": "Spurs Visit Pelicans in New Orleans",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model makes the Spurs a heavy favorite with an 84% win chance against the Pelicans. San Antonio holds a 22-7 record and is 7-3 in its last 10 games. New Orleans sits at 7-21 and has lost 6 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910156": {
+    "facts_sha256": "ec2fcc7dc4688ac8",
+    "game_id": "espn-401910156",
+    "generated_at_utc": "2026-12-20T16:13:38+00:00",
+    "headline": "Celtics host Pistons",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Celtics a 71% chance at home against the Pistons as a heavy favorite. Boston has won 8 straight games and holds a 20-8 record.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910157": {
+    "facts_sha256": "db000fec0572f84b",
+    "game_id": "espn-401910157",
+    "generated_at_utc": "2026-12-20T16:13:38+00:00",
+    "headline": "Warriors Visit Bucks On December 20",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Warriors a 62% chance against the Bucks. Golden State has lost 3 in a row, while Milwaukee has lost 6 in a row and holds a 3-7 last-10 record.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910158": {
+    "facts_sha256": "0af5758856c480aa",
+    "game_id": "espn-401910158",
+    "generated_at_utc": "2026-12-20T16:13:38+00:00",
+    "headline": "Clippers Host Pacers in Tight Matchup",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Clippers a 54% chance against the Pacers. Los Angeles has lost 5 in a row and holds a 1-9 record in its last 10 games, while Indiana sits at 10-16.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "f79d8f572c445fdd",
     "game_id": "espn-401937079",
