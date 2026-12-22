@@ -1113,6 +1113,36 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910169": {
+    "facts_sha256": "be327e4bc459868e",
+    "game_id": "espn-401910169",
+    "generated_at_utc": "2026-12-22T18:01:49+00:00",
+    "headline": "Raptors face Wizards",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Raptors a 64% chance against the Wizards. Toronto has won 2 in a row and is 6-4 in its last 10, while Washington has lost 1 in a row and holds a 3-7 record in its last 10.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910170": {
+    "facts_sha256": "cc6712e850b67276",
+    "game_id": "espn-401910170",
+    "generated_at_utc": "2026-12-22T18:01:49+00:00",
+    "headline": "Thunder Host Pistons",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Thunder a 53% chance against the Pistons. Oklahoma City comes in at 14-13 with a win, while Detroit sits at 16-11 and has lost 1 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910171": {
+    "facts_sha256": "97cadf6cc65789e3",
+    "game_id": "espn-401910171",
+    "generated_at_utc": "2026-12-22T18:01:49+00:00",
+    "headline": "Warriors host Mavericks in a close contest",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Warriors a 55% chance against the Mavericks. Golden State sits at 15-13 and has won 1 straight, while Dallas holds a 16-11 record and also has won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "f79d8f572c445fdd",
     "game_id": "espn-401937079",
