@@ -823,6 +823,27 @@
     "recap": "The Nuggets beat the Clippers 126-88. The model had given the Nuggets a 67% chance, so the pick held.",
     "source": "template"
   },
+  "espn-401910169": {
+    "facts_sha256": "d0f8fb175b4bcbf7",
+    "game_id": "espn-401910169",
+    "generated_at_utc": "2026-12-23T18:00:28+00:00",
+    "recap": "The Wizards beat the Raptors 109-102. The model had given the Wizards a 36% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910170": {
+    "facts_sha256": "afc0989d0038d83e",
+    "game_id": "espn-401910170",
+    "generated_at_utc": "2026-12-23T18:00:28+00:00",
+    "recap": "The Pistons beat the Thunder 127-117. The model had given the Pistons a 47% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910171": {
+    "facts_sha256": "020fd7eb6ffedf7c",
+    "game_id": "espn-401910171",
+    "generated_at_utc": "2026-12-23T18:00:28+00:00",
+    "recap": "The Mavericks beat the Warriors 128-118. The model had given the Mavericks a 45% chance, so this one was an upset.",
+    "source": "template"
+  },
   "espn-401937079": {
     "facts_sha256": "433035569bb4c492",
     "game_id": "espn-401937079",
