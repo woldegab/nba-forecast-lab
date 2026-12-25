@@ -1,4 +1,44 @@
 {
+  "espn-401909098": {
+    "facts_sha256": "6224b9b22d3d1fbb",
+    "game_id": "espn-401909098",
+    "generated_at_utc": "2026-12-25T17:50:36+00:00",
+    "headline": "Celtics host Heat on Christmas Day",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model makes the Celtics a heavy favorite with an 80% win chance over the Heat. Boston is 22-8 and has won 10 straight, while Miami enters at 20-10 and has lost 1 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401909099": {
+    "facts_sha256": "72544cdcfb247891",
+    "game_id": "espn-401909099",
+    "generated_at_utc": "2026-12-25T17:50:36+00:00",
+    "headline": "Lakers Host 76ers",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model makes the Lakers a heavy favorite with a 76% chance to win against the 76ers. Los Angeles comes in with a 23-7 record and went 7-3 in its last 10, while Philadelphia has lost 2 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401909100": {
+    "facts_sha256": "06de2612b27dff01",
+    "game_id": "espn-401909100",
+    "generated_at_utc": "2026-12-25T17:50:36+00:00",
+    "headline": "Timberwolves and Thunder Face Off",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Timberwolves a 63% chance at home. Minnesota has won 1 straight, while the Thunder has won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401909101": {
+    "facts_sha256": "017129bda18d88e2",
+    "game_id": "espn-401909101",
+    "generated_at_utc": "2026-12-25T17:50:36+00:00",
+    "headline": "Warriors host Nuggets on Christmas",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Nuggets a 57% chance to win in Golden State. Denver has won 2 in a row, while the Warriors have lost 2 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401909326": {
     "facts_sha256": "acda9e8b1b8f7220",
     "game_id": "espn-401909326",
