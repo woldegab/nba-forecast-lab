@@ -1329,6 +1329,86 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910187": {
+    "facts_sha256": "044088cc621c580d",
+    "game_id": "espn-401910187",
+    "generated_at_utc": "2026-12-26T16:53:27+00:00",
+    "headline": "Trail Blazers visit Wizards on December 26",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Trail Blazers a 66% chance against the Wizards. Portland has lost 2 in a row, while Washington has dropped 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910188": {
+    "facts_sha256": "f328d29d808688d2",
+    "game_id": "espn-401910188",
+    "generated_at_utc": "2026-12-26T16:53:27+00:00",
+    "headline": "Hawks Host Hornets on December 26",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Hawks a heavy favorite 71% chance at home. Atlanta holds an 18-11 record and has won 1 straight, while Charlotte sits at 11-18 and has won 2 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910189": {
+    "facts_sha256": "ebee0a659a40e6fa",
+    "game_id": "espn-401910189",
+    "generated_at_utc": "2026-12-26T16:53:27+00:00",
+    "headline": "Pacers and Jazz Meet in Utah",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Pacers a slight edge with a 56% win chance over the Jazz. Indiana holds a 12-17 record and has won 1 straight, while Utah sits at 8-23 and has also won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910190": {
+    "facts_sha256": "ae80aca2e7ca07a5",
+    "game_id": "espn-401910190",
+    "generated_at_utc": "2026-12-26T16:53:27+00:00",
+    "headline": "Brooklyn Nets Host New Orleans Pelicans",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Nets a 69% chance at home. Brooklyn is 11-18 and has lost 1 in a row, while the Pelicans are 7-24 and have lost 9 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910191": {
+    "facts_sha256": "e699cd540e7a2060",
+    "game_id": "espn-401910191",
+    "generated_at_utc": "2026-12-26T16:53:27+00:00",
+    "headline": "Orlando Magic Host Toronto Raptors",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Magic a 65% chance against the Raptors. Orlando is 15-14 and has lost 1 in a row, while Toronto is 12-17 and has lost 2 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910192": {
+    "facts_sha256": "1c17493070a94755",
+    "game_id": "espn-401910192",
+    "generated_at_utc": "2026-12-26T16:53:27+00:00",
+    "headline": "Model favors Pistons over Bulls",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Pistons a 61% chance against the Bulls. Detroit holds a 17-12 record while Chicago is 12-17 with a record of 5-5 in its last 10.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910193": {
+    "facts_sha256": "836b6ab05bb84884",
+    "game_id": "espn-401910193",
+    "generated_at_utc": "2026-12-26T16:53:27+00:00",
+    "headline": "Mavericks Host Suns on December 26",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Mavericks a 61% chance to win at home against the Suns. Dallas has won 3 straight games and holds an 18-11 record, while Phoenix has lost 1 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910194": {
+    "facts_sha256": "6d9ee79c20953997",
+    "game_id": "espn-401910194",
+    "generated_at_utc": "2026-12-26T16:53:27+00:00",
+    "headline": "Grizzlies Face Clippers in Late Game",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Grizzlies a 61% chance against the Clippers. Memphis has won 2 in a row and holds a 21-11 record, while Los Angeles sits at 6-22.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "f79d8f572c445fdd",
     "game_id": "espn-401937079",

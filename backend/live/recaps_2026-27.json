@@ -1,4 +1,32 @@
 {
+  "espn-401909098": {
+    "facts_sha256": "1b34b7ed26870b61",
+    "game_id": "espn-401909098",
+    "generated_at_utc": "2026-12-26T16:54:27+00:00",
+    "recap": "The Celtics beat the Heat 131-85. The model had given the Celtics a 80% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401909099": {
+    "facts_sha256": "aa663a14a1b0eede",
+    "game_id": "espn-401909099",
+    "generated_at_utc": "2026-12-26T16:54:27+00:00",
+    "recap": "The 76ers beat the Lakers 126-104. The model had given the 76ers a 24% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401909100": {
+    "facts_sha256": "1dd4979ec373fd2c",
+    "game_id": "espn-401909100",
+    "generated_at_utc": "2026-12-26T16:54:27+00:00",
+    "recap": "The Thunder beat the Timberwolves 114-107. The model had given the Thunder a 37% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401909101": {
+    "facts_sha256": "677dce7459a2407c",
+    "game_id": "espn-401909101",
+    "generated_at_utc": "2026-12-26T16:54:27+00:00",
+    "recap": "The Nuggets beat the Warriors 116-108. The model had given the Nuggets a 57% chance, so the pick held.",
+    "source": "template"
+  },
   "espn-401909326": {
     "facts_sha256": "c884b3e66357f092",
     "game_id": "espn-401909326",
