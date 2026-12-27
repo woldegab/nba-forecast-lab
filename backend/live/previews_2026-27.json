@@ -1409,6 +1409,126 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910195": {
+    "facts_sha256": "a1f0789a1454204a",
+    "game_id": "espn-401910195",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Rockets Host Thunder",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Rockets a heavy favorite 73% chance at home. Houston is 22-7 with an 8-2 last-10 record and has won 1 straight, while the Thunder enter at 16-14 and have won 2 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910196": {
+    "facts_sha256": "b730397532a218c7",
+    "game_id": "espn-401910196",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Cavaliers Host Wizards in Cleveland",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Cavaliers a heavy favorite 82% chance against the Wizards. Cleveland has won 3 straight, while Washington is playing after playing yesterday.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910197": {
+    "facts_sha256": "2280d09c7695e5f4",
+    "game_id": "espn-401910197",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Heat and Hornets clash in Miami",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Heat a 68% chance against the Hornets. Miami holds a 20-11 record and has lost 2 in a row, while Charlotte has won 3 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910198": {
+    "facts_sha256": "b47f222ba4b028e7",
+    "game_id": "espn-401910198",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Knicks host Nets in New York",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Knicks an 80% chance at home against the Nets. New York has lost 4 in a row, while Brooklyn has won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910199": {
+    "facts_sha256": "586578712aebab28",
+    "game_id": "espn-401910199",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Magic Host Bucks in Orlando",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Magic a heavy favorite 79% chance against the Bucks. Orlando brings a 16-14 record into the game, while Milwaukee has lost 9 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910200": {
+    "facts_sha256": "ed700415e3798e39",
+    "game_id": "espn-401910200",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Kings host Jazz in close matchup",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Kings a 56% chance at home. Sacramento has lost 3 in a row and is 2-8 in its last 10, while the Jazz have dropped 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910201": {
+    "facts_sha256": "ffddde1a714276c9",
+    "game_id": "espn-401910201",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Pistons Host Trail Blazers",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Pistons a heavy favorite 73% chance at home against the Trail Blazers. Detroit has won 1 straight, while Portland has lost 3 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910202": {
+    "facts_sha256": "af06fcbd593f5ca7",
+    "game_id": "espn-401910202",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Spurs host Hawks in San Antonio",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Spurs a heavy favorite 80% chance at home. San Antonio has won 4 straight, while the Hawks have lost 1 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910203": {
+    "facts_sha256": "d548cfd787f651a6",
+    "game_id": "espn-401910203",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Nuggets face Pacers",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Denver Nuggets a heavy favorite 77% chance against the Indiana Pacers. Denver has won 3 straight with a 17-12 record, while Indiana holds a 13-17 record and has won 2 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910204": {
+    "facts_sha256": "fa74429a960b824d",
+    "game_id": "espn-401910204",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Timberwolves and Warriors face off",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Timberwolves a slight edge with a 59% win chance against the Warriors. Minnesota has lost 1 in a row at 21-11, while Golden State has lost 3 in a row at 15-16.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910205": {
+    "facts_sha256": "dfe335dcc739c20c",
+    "game_id": "espn-401910205",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Clippers Face 76ers",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the 76ers a 69% chance against the Clippers. Philadelphia has won 1 straight. The Clippers carry a record of 6-23 and have lost 1 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910206": {
+    "facts_sha256": "44a17b507c906eb2",
+    "game_id": "espn-401910206",
+    "generated_at_utc": "2026-12-27T17:26:08+00:00",
+    "headline": "Lakers host Grizzlies with a heavy favorite edge",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Lakers a 73% chance at home. Los Angeles has lost 2 in a row and holds a 23-8 record, while the Grizzlies enter at 22-11 after winning 3 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "f79d8f572c445fdd",
     "game_id": "espn-401937079",
