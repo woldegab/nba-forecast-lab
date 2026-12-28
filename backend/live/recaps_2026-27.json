@@ -1046,6 +1046,92 @@
     "recap": "The Memphis Grizzlies defeated the LA Clippers 122-100. The model's pre-game pick of the Grizzlies with a sixty-one percent win chance was correct.",
     "source": "ai"
   },
+  "espn-401910195": {
+    "facts_sha256": "16a07ec65a907bf8",
+    "game_id": "espn-401910195",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "recap": "The Thunder beat the Rockets 119-102. The model had given the Thunder a 27% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910196": {
+    "facts_sha256": "7cd25aab7caa1060",
+    "game_id": "espn-401910196",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "recap": "The Cavaliers beat the Wizards 123-104. The model had given the Cavaliers a 82% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910197": {
+    "facts_sha256": "7f6ffa1653e19bd7",
+    "game_id": "espn-401910197",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "recap": "The Hornets beat the Heat 129-123. The model had given the Hornets a 32% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910198": {
+    "facts_sha256": "705a102af8d46f44",
+    "game_id": "espn-401910198",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "recap": "The Knicks beat the Nets 115-106. The model had given the Knicks a 80% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910199": {
+    "facts_sha256": "b3644615357f2941",
+    "game_id": "espn-401910199",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "recap": "The Magic beat the Bucks 113-92. The model had given the Magic a 79% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910200": {
+    "facts_sha256": "203cb99de8334ebf",
+    "game_id": "espn-401910200",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "recap": "The Jazz beat the Kings 122-117. The model had given the Jazz a 44% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910201": {
+    "facts_sha256": "d5080bcb727d7564",
+    "game_id": "espn-401910201",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Detroit Pistons defeated the Portland Trail Blazers 104-97. The model's pre-game pick of the Pistons with a 73% win chance was correct.",
+    "source": "ai"
+  },
+  "espn-401910202": {
+    "facts_sha256": "f14238636f1bdb19",
+    "game_id": "espn-401910202",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "recap": "The Spurs beat the Hawks 132-96. The model had given the Spurs a 80% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910203": {
+    "facts_sha256": "8789a0336c8d7d6b",
+    "game_id": "espn-401910203",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "recap": "The Nuggets beat the Pacers 125-102. The model had given the Nuggets a 77% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910204": {
+    "facts_sha256": "72a05baabb66056c",
+    "game_id": "espn-401910204",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "recap": "The Warriors beat the Timberwolves 105-104. The model had given the Warriors a 41% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910205": {
+    "facts_sha256": "c643b33b73352714",
+    "game_id": "espn-401910205",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Philadelphia 76ers defeated the LA Clippers 119-117. The model's pre-game pick of the 76ers with a sixty-nine percent win chance was correct.",
+    "source": "ai"
+  },
+  "espn-401910206": {
+    "facts_sha256": "c2a91f364968b54d",
+    "game_id": "espn-401910206",
+    "generated_at_utc": "2026-12-28T21:35:14+00:00",
+    "recap": "The Lakers beat the Grizzlies 110-98. The model had given the Lakers a 73% chance, so the pick held.",
+    "source": "template"
+  },
   "espn-401937079": {
     "facts_sha256": "433035569bb4c492",
     "game_id": "espn-401937079",

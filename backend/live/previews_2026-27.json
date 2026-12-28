@@ -1529,6 +1529,46 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910207": {
+    "facts_sha256": "4ccdba3fbe13c1bf",
+    "game_id": "espn-401910207",
+    "generated_at_utc": "2026-12-28T21:34:45+00:00",
+    "headline": "Raptors host Pelicans with a heavy favorite edge",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Raptors a 77% chance at home against the Pelicans. Toronto holds a 12-18 record while New Orleans has lost 10 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910208": {
+    "facts_sha256": "b06cde9bd6de2824",
+    "game_id": "espn-401910208",
+    "generated_at_utc": "2026-12-28T21:34:45+00:00",
+    "headline": "Celtics host Cavaliers with heavy favorite status",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Celtics a massive 87% win chance against the Cavaliers. Boston enters this game having won 11 straight with a 10-0 record in their last 10, while Cleveland has won 4 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910209": {
+    "facts_sha256": "630d5cd9d29e569e",
+    "game_id": "espn-401910209",
+    "generated_at_utc": "2026-12-28T21:34:45+00:00",
+    "headline": "Suns Host Warriors in Phoenix",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Suns a heavy favorite 72% chance to win at home. Phoenix has lost 2 in a row and sits at 15-16, while Golden State is 16-16 with a win in its last outing.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910210": {
+    "facts_sha256": "fdca113b3258a664",
+    "game_id": "espn-401910210",
+    "generated_at_utc": "2026-12-28T21:34:45+00:00",
+    "headline": "Nuggets face Timberwolves in Denver",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Nuggets a 62% chance to win at home. Denver has won 4 straight, while the Timberwolves have lost 2 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "f79d8f572c445fdd",
     "game_id": "espn-401937079",
