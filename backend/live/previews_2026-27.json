@@ -1659,6 +1659,64 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910220": {
+    "facts_sha256": "3ecdcc0222a9ed25",
+    "game_id": "espn-401910220",
+    "generated_at_utc": "2026-12-30T23:19:30+00:00",
+    "headline": "Pistons Host Pelicans",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Pistons a heavy favorite 89% chance against the Pelicans. Detroit has won 2 straight, while New Orleans has lost 11 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910221": {
+    "facts_sha256": "b0fe5a6ecebc48df",
+    "game_id": "espn-401910221",
+    "generated_at_utc": "2026-12-30T23:19:30+00:00",
+    "headline": "Wizards at Raptors, 7:30 PM ET",
+    "preview": "The model gives the Raptors a 74% chance to win. The Wizards are 12-21 this season (4-6 in their last 10), and the Raptors are 13-18 (5-5).",
+    "source": "template"
+  },
+  "espn-401910222": {
+    "facts_sha256": "164d6d131c64a462",
+    "game_id": "espn-401910222",
+    "generated_at_utc": "2026-12-30T23:19:30+00:00",
+    "headline": "Celtics and Bulls face off",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Celtics an 81% win chance as a heavy favorite against the Bulls. Boston has won 12 straight and is 10-0 in its last 10. Chicago has lost 2 in a row and sits at 12-19.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910223": {
+    "facts_sha256": "f28bea551293df3f",
+    "game_id": "espn-401910223",
+    "generated_at_utc": "2026-12-30T23:19:30+00:00",
+    "headline": "Suns Host 76ers",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Suns a 62% chance against the 76ers. Phoenix has a 16-16 record and has won 1 straight, while Philadelphia is 22-11 and has won 3 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910224": {
+    "facts_sha256": "375c46977fe1dc2d",
+    "game_id": "espn-401910224",
+    "generated_at_utc": "2026-12-30T23:19:30+00:00",
+    "headline": "Knicks visit Jazz in Utah",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Knicks a 62% chance against the Jazz. New York holds a 16-16 record and has won 1 straight, while Utah is 9-24 and also has won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910225": {
+    "facts_sha256": "212c7cf55f08ee21",
+    "game_id": "espn-401910225",
+    "generated_at_utc": "2026-12-30T23:19:30+00:00",
+    "headline": "Warriors host Rockets",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Rockets a 60% chance against the Warriors. Houston has lost 2 in a row, while Golden State is 16-17 overall and has lost 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "f79d8f572c445fdd",
     "game_id": "espn-401937079",
