@@ -1231,6 +1231,52 @@
     "recap": "The Los Angeles Lakers defeated the Houston Rockets 131-113. The model's pre-game pick of the Lakers with a 52% win chance was correct.",
     "source": "ai"
   },
+  "espn-401910220": {
+    "facts_sha256": "c1e4c7c41e1aad14",
+    "game_id": "espn-401910220",
+    "generated_at_utc": "2026-12-31T18:53:52+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Detroit Pistons defeated the New Orleans Pelicans 115-97 to extend their winning streak to two games. The model correctly picked the Pistons to win, giving them an 89 percent chance of victory.",
+    "source": "ai"
+  },
+  "espn-401910221": {
+    "facts_sha256": "dd711b281132f9ce",
+    "game_id": "espn-401910221",
+    "generated_at_utc": "2026-12-31T18:53:52+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Toronto Raptors defeated the Washington Wizards 113-100 to extend their winning streak to one game. The model's pre-game pick of the Raptors with a 74% win chance was correct.",
+    "source": "ai"
+  },
+  "espn-401910222": {
+    "facts_sha256": "21d3534a9afeb3dc",
+    "game_id": "espn-401910222",
+    "generated_at_utc": "2026-12-31T18:53:52+00:00",
+    "recap": "The Celtics beat the Bulls 115-100. The model had given the Celtics a 81% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910223": {
+    "facts_sha256": "9b6f2b70529ebb91",
+    "game_id": "espn-401910223",
+    "generated_at_utc": "2026-12-31T18:53:52+00:00",
+    "recap": "The Suns beat the 76ers 123-117. The model had given the Suns a 62% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910224": {
+    "facts_sha256": "8f7fb3aa51aad6d1",
+    "game_id": "espn-401910224",
+    "generated_at_utc": "2026-12-31T18:53:52+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The New York Knicks defeated the Utah Jazz 115-111. The model's pre-game pick of the Knicks was correct with a sixty-two percent win chance.",
+    "source": "ai"
+  },
+  "espn-401910225": {
+    "facts_sha256": "3fc82d192369227c",
+    "game_id": "espn-401910225",
+    "generated_at_utc": "2026-12-31T18:53:52+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Golden State Warriors pulled off an upset by defeating the Houston Rockets 106-105. The model's pre-game pick of a sixty percent chance for the away team was incorrect.",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "433035569bb4c492",
     "game_id": "espn-401937079",
