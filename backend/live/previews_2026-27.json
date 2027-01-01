@@ -1797,6 +1797,66 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910235": {
+    "facts_sha256": "62dc305bf01d18a8",
+    "game_id": "espn-401910235",
+    "generated_at_utc": "2027-01-01T18:54:42+00:00",
+    "headline": "Spurs visit Wizards on January 1",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Spurs an 83% chance as a heavy favorite in Washington. San Antonio has won 7 straight, while the Wizards have lost 2 in a row and are 3-7 in their last 10.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910236": {
+    "facts_sha256": "118d38df8d9dd283",
+    "game_id": "espn-401910236",
+    "generated_at_utc": "2027-01-01T18:54:42+00:00",
+    "headline": "Pistons Host Magic on January 1",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Pistons a heavy favorite 76% chance at home. Detroit brings a 20-12 record and has won 3 straight, while Orlando is 18-15.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910237": {
+    "facts_sha256": "5f1e4dca737d5596",
+    "game_id": "espn-401910237",
+    "generated_at_utc": "2027-01-01T18:54:42+00:00",
+    "headline": "Raptors host Clippers on January 1",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Raptors a heavy favorite 79% chance to win at home. Toronto has won 2 straight, while the Clippers have lost 4 in a row and are 1-9 in their last 10 games.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910238": {
+    "facts_sha256": "e1f0a68f4b852822",
+    "game_id": "espn-401910238",
+    "generated_at_utc": "2027-01-01T18:54:42+00:00",
+    "headline": "76ers visit Bucks on January 1",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the 76ers a heavy favorite 79% chance against the Bucks. Milwaukee has lost 12 in a row and is 0-10 in its last 10, while Philadelphia has lost 1 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910239": {
+    "facts_sha256": "e8655151edd3524e",
+    "game_id": "espn-401910239",
+    "generated_at_utc": "2027-01-01T18:54:42+00:00",
+    "headline": "Rockets Host Mavericks",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Rockets a heavy favorite 71% chance at home. Houston has lost 3 in a row, while Dallas has won 5 straight and is 8-2 in its last 10.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910240": {
+    "facts_sha256": "cc09506c4c6178a3",
+    "game_id": "espn-401910240",
+    "generated_at_utc": "2027-01-01T18:54:42+00:00",
+    "headline": "Celtics visit Jazz as heavy favorites",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Celtics an 84% chance in Utah, making them a heavy favorite. Boston has won 13 straight and is 10-0 in its last 10, while the Jazz carry a 9-25 record and have lost 1 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "f79d8f572c445fdd",
     "game_id": "espn-401937079",
