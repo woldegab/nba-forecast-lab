@@ -1337,6 +1337,50 @@
     "recap": "The Phoenix Suns defeated the New York Knicks 121-102 to extend their winning streak to two games. The model's pre-game pick of the Suns was correct with a fifty-seven percent win chance.",
     "source": "ai"
   },
+  "espn-401910235": {
+    "facts_sha256": "c688fff4de2c3c32",
+    "game_id": "espn-401910235",
+    "generated_at_utc": "2027-01-02T17:29:26+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The San Antonio Spurs defeated the Washington Wizards 120-101. The model's pre-game pick was right, giving the Spurs an 83% chance to win.",
+    "source": "ai"
+  },
+  "espn-401910236": {
+    "facts_sha256": "7fea6ef2bac35032",
+    "game_id": "espn-401910236",
+    "generated_at_utc": "2027-01-02T17:29:26+00:00",
+    "model": "gemini-flash-lite-latest",
+    "recap": "The Detroit Pistons defeated the Orlando Magic 119-104. The model's pre-game pick was right, having given Detroit a seventy-six percent chance to win.",
+    "source": "ai"
+  },
+  "espn-401910237": {
+    "facts_sha256": "263917353e2cf40e",
+    "game_id": "espn-401910237",
+    "generated_at_utc": "2027-01-02T17:29:26+00:00",
+    "recap": "The Raptors beat the Clippers 130-95. The model had given the Raptors a 79% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910238": {
+    "facts_sha256": "bfe4dffdef8e61c5",
+    "game_id": "espn-401910238",
+    "generated_at_utc": "2027-01-02T17:29:26+00:00",
+    "recap": "The 76ers beat the Bucks 113-101. The model had given the 76ers a 79% chance, so the pick held.",
+    "source": "template"
+  },
+  "espn-401910239": {
+    "facts_sha256": "bb98fefbe341f962",
+    "game_id": "espn-401910239",
+    "generated_at_utc": "2027-01-02T17:29:26+00:00",
+    "recap": "The Mavericks beat the Rockets 114-104. The model had given the Mavericks a 29% chance, so this one was an upset.",
+    "source": "template"
+  },
+  "espn-401910240": {
+    "facts_sha256": "740b801a82ed3b18",
+    "game_id": "espn-401910240",
+    "generated_at_utc": "2027-01-02T17:29:26+00:00",
+    "recap": "The Celtics beat the Jazz 121-107. The model had given the Celtics a 84% chance, so the pick held.",
+    "source": "template"
+  },
   "espn-401937079": {
     "facts_sha256": "433035569bb4c492",
     "game_id": "espn-401937079",

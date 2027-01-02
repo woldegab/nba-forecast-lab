@@ -1857,6 +1857,106 @@
     "prompt": "v4",
     "source": "ai"
   },
+  "espn-401910241": {
+    "facts_sha256": "5d0d39019013d622",
+    "game_id": "espn-401910241",
+    "generated_at_utc": "2027-01-02T17:27:50+00:00",
+    "headline": "Hornets Host Cavaliers",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Hornets a 61% chance against the Cavaliers. Charlotte is 8-2 in its last 10 games, while Cleveland has won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910242": {
+    "facts_sha256": "c3716c69e92d27b4",
+    "game_id": "espn-401910242",
+    "generated_at_utc": "2027-01-02T17:27:50+00:00",
+    "headline": "Nuggets Face Knicks at Home",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Nuggets a 69% chance against the Knicks. Denver enters with a 19-13 record and has won 1 straight, while New York sits at 17-17 and has lost 1 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910243": {
+    "facts_sha256": "dd837933386774fb",
+    "game_id": "espn-401910243",
+    "generated_at_utc": "2027-01-02T17:27:50+00:00",
+    "headline": "Timberwolves Visit Pacers in Indiana",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Timberwolves a close 57% edge over the Pacers. Minnesota sits at 22-13 and has lost 1 in a row, while Indiana holds a 14-19 record and also has lost 1 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910244": {
+    "facts_sha256": "da8cce6313f8899b",
+    "game_id": "espn-401910244",
+    "generated_at_utc": "2027-01-02T17:27:50+00:00",
+    "headline": "Heat Face Pelicans in New Orleans",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Heat a 67% chance against the Pelicans. Miami has lost 5 in a row, while New Orleans brings a 7-28 record and has lost 13 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910245": {
+    "facts_sha256": "de3867aa7d93a95e",
+    "game_id": "espn-401910245",
+    "generated_at_utc": "2027-01-02T17:27:50+00:00",
+    "headline": "Hawks host Mavericks",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Hawks a 68% chance at home. Atlanta has won 2 in a row and holds a 20-13 record, while Dallas has won 6 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910246": {
+    "facts_sha256": "9a82ae66116a5e0d",
+    "game_id": "espn-401910246",
+    "generated_at_utc": "2027-01-02T17:27:50+00:00",
+    "headline": "Lakers face Bulls on the road",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Lakers a 64% chance against the Bulls. Los Angeles has won 3 in a row, while Chicago has lost 3 in a row.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910247": {
+    "facts_sha256": "f63984e74f0a9d3d",
+    "game_id": "espn-401910247",
+    "generated_at_utc": "2027-01-02T17:27:50+00:00",
+    "headline": "Thunder host Jazz on January 2",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model makes the Thunder a heavy favorite with an 88% chance to win. Oklahoma City has won 5 straight and holds a 19-14 record. Utah has lost 2 in a row and stands at 9-26.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910248": {
+    "facts_sha256": "1deee16e0d270879",
+    "game_id": "espn-401910248",
+    "generated_at_utc": "2027-01-02T17:27:50+00:00",
+    "headline": "Warriors Host Nets on January 2",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Warriors a 66% chance against the Nets. Golden State has won 1 straight, while Brooklyn has won 1 straight.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910249": {
+    "facts_sha256": "033726f03c38c795",
+    "game_id": "espn-401910249",
+    "generated_at_utc": "2027-01-02T17:27:50+00:00",
+    "headline": "Suns Host Kings in Phoenix",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Suns an 87% chance to win at home. Phoenix has won 3 straight and holds an 18-16 record, while the Kings have lost 6 in a row at 4-27.",
+    "prompt": "v4",
+    "source": "ai"
+  },
+  "espn-401910250": {
+    "facts_sha256": "58ebc91cedeab77b",
+    "game_id": "espn-401910250",
+    "generated_at_utc": "2027-01-02T17:27:50+00:00",
+    "headline": "Celtics Face Trail Blazers",
+    "model": "gemini-flash-lite-latest",
+    "preview": "The model gives the Celtics a 65% chance against the Trail Blazers. Boston has won 14 straight and goes into Portland with a 26-8 record, while the Trail Blazers are 18-15.",
+    "prompt": "v4",
+    "source": "ai"
+  },
   "espn-401937079": {
     "facts_sha256": "f79d8f572c445fdd",
     "game_id": "espn-401937079",
